@@ -1,0 +1,28 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# And all the file types you're interested in.
+!*.r
+!*.R
+!*.py
+!*.ipynb
+!*.Rmd
+!*.rmd
+.Rproj.user
+!*.txt
+secrets.txt
+!.gitignore
+!*.sql
+!*.md
+*.pdf
+*.PDF
+!*.drawio
+!*.png
